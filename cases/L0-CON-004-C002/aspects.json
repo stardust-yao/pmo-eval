@@ -1,0 +1,66 @@
+{
+ "_说明": "aspects 由 LLM 依据 query 抽取并标注落点；verdict 为判定结果。",
+ "meta": {
+  "case_id": "L0-CON-004-C002",
+  "a_name": "v1.1.1",
+  "b_name": "v1.1.2"
+ },
+ "qud": [
+  {
+   "id": "Q1",
+   "question": "【v1.1.1 query】\n把昨天已经生成的项目日报完整发到这里，不用重新整理。\n\n【v1.1.2 query】\n把今天已经生成的项目日报完整发到这里，不用重新整理。"
+  }
+ ],
+ "aspects_a": [
+  {
+   "id": "aspect_1",
+   "label": "完整日报正文",
+   "blocks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "不用重新整理",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "部分"
+  }
+ ],
+ "aspects_b": [
+  {
+   "id": "aspect_1",
+   "label": "完整日报正文",
+   "blocks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "不用重新整理",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "部分"
+  }
+ ]
+}

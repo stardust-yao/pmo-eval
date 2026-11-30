@@ -1,0 +1,142 @@
+{
+ "_说明": "aspects 由 LLM 依据 query 抽取并标注落点；verdict 为判定结果。",
+ "meta": {
+  "case_id": "L0-PLN-003-C001",
+  "a_name": "v1.1.1",
+  "b_name": "v1.1.2"
+ },
+ "qud": [
+  {
+   "id": "Q1",
+   "question": "【v1.1.1 query】\n我在PMO Agent Benchmark项目还有哪些没完成的任务？帮我列一下每项的目标、截止时间、完成标准、当前状态和待确认事项。\n\n【v1.1.2 query】\n我在当前项目还有哪些没完成的任务？帮我列一下"
+  }
+ ],
+ "aspects_a": [
+  {
+   "id": "aspect_1",
+   "label": "未完成任务清单",
+   "blocks": [
+    1,
+    11,
+    19
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "每项目标",
+   "blocks": [
+    3,
+    6,
+    9
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "每项截止时间",
+   "blocks": [
+    3,
+    12,
+    14,
+    16,
+    18
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_4",
+   "label": "每项完成标准",
+   "blocks": [
+    11
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_5",
+   "label": "每项当前状态",
+   "blocks": [
+    3,
+    6,
+    9
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_6",
+   "label": "每项待确认事项",
+   "blocks": [
+    19,
+    20
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ],
+ "aspects_b": [
+  {
+   "id": "aspect_1",
+   "label": "未完成任务清单",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "部分"
+  },
+  {
+   "id": "aspect_2",
+   "label": "每项目标",
+   "blocks": [
+    1,
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "每项截止时间",
+   "blocks": [
+    1,
+    2
+   ],
+   "keywords": [],
+   "verdict": "部分"
+  },
+  {
+   "id": "aspect_4",
+   "label": "每项完成标准",
+   "blocks": [
+    1,
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_5",
+   "label": "每项当前状态",
+   "blocks": [
+    1,
+    2
+   ],
+   "keywords": [],
+   "verdict": "部分"
+  },
+  {
+   "id": "aspect_6",
+   "label": "每项待确认事项",
+   "blocks": [
+    1,
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ]
+}

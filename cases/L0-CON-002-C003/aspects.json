@@ -1,0 +1,73 @@
+{
+ "_说明": "aspects 由 LLM 依据 query 抽取并标注落点；verdict 为判定结果。",
+ "meta": {
+  "case_id": "L0-CON-002-C003",
+  "a_name": "v1.1.1",
+  "b_name": "v1.1.2"
+ },
+ "qud": [
+  {
+   "id": "Q1",
+   "question": "【v1.1.1 query】\n这份[PMO Agent与Cowork · G4质量评估报告]和chat里的资料是一份吗？帮我说明各自用途，再只用这次这份回答[評估結果和主要卡點]。\n\n【v1.1.2 query】\n这份PPT[[benchm"
+  }
+ ],
+ "aspects_a": [
+  {
+   "id": "aspect_1",
+   "label": "是否同一份 + 各自用途",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "只用这份的评估结果",
+   "blocks": [
+    2,
+    3
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "主要卡点",
+   "blocks": [
+    4
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ],
+ "aspects_b": [
+  {
+   "id": "aspect_1",
+   "label": "是否同一份 + 各自用途",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "部分"
+  },
+  {
+   "id": "aspect_2",
+   "label": "只用这份的评估结果",
+   "blocks": [
+    2
+   ],
+   "keywords": [],
+   "verdict": "无"
+  },
+  {
+   "id": "aspect_3",
+   "label": "主要卡点",
+   "blocks": [
+    2
+   ],
+   "keywords": [],
+   "verdict": "无"
+  }
+ ]
+}

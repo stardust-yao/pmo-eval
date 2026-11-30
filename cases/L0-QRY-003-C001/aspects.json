@@ -1,0 +1,118 @@
+{
+ "_说明": "aspects 由 LLM 依据 query 抽取并标注落点；verdict 为判定结果。",
+ "meta": {
+  "case_id": "L0-QRY-003-C001",
+  "a_name": "v1.1.1",
+  "b_name": "v1.1.2"
+ },
+ "qud": [
+  {
+   "id": "Q1",
+   "question": "【v1.1.1 query】\n关于PMO Agent Benchmark正式测试应使用哪个dataset？目前确认的决定是什么？是谁在负责，当前进展到哪里了？请附上对应的原始消息、文档或任务记录。\n\n【v1.1.2 query】\n关于[pr"
+  }
+ ],
+ "aspects_a": [
+  {
+   "id": "aspect_1",
+   "label": "目前确认的决定",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "谁在负责",
+   "blocks": [
+    4,
+    5
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "当前进展",
+   "blocks": [
+    6
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_4",
+   "label": "附原始消息/文档/任务记录",
+   "blocks": [
+    2,
+    3,
+    7,
+    8,
+    9
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_5",
+   "label": "还缺什么关键证据",
+   "blocks": [
+    10
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ],
+ "aspects_b": [
+  {
+   "id": "aspect_1",
+   "label": "目前确认的决定",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "谁在负责",
+   "blocks": [
+    3,
+    4,
+    6
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "当前进展",
+   "blocks": [
+    5
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_4",
+   "label": "附原始消息/文档/任务记录",
+   "blocks": [
+    2,
+    4,
+    6,
+    8
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_5",
+   "label": "还缺什么关键证据",
+   "blocks": [
+    7
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ]
+}

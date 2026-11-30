@@ -1,0 +1,97 @@
+{
+ "_说明": "aspects 由 LLM 依据 query 抽取并标注落点；verdict 为判定结果。",
+ "meta": {
+  "case_id": "L0-PLN-001-C002",
+  "a_name": "v1.1.1",
+  "b_name": "v1.1.2"
+ },
+ "qud": [
+  {
+   "id": "Q1",
+   "question": "【v1.1.1 query】\n新一輪的benchmark 評估目标还是今天完成，但我的token 似乎不太夠了。请帮我判断现有计划是否可行，并列出：\n1. 时间和资源上的冲突；\n2. 可选的调整办法及各自影响；\n3. 需要我决定的事。\n\n【"
+  }
+ ],
+ "aspects_a": [
+  {
+   "id": "aspect_1",
+   "label": "计划是否可行",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "时间和资源冲突",
+   "blocks": [
+    3,
+    4,
+    5
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "可选调整办法及影响",
+   "blocks": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_4",
+   "label": "需要我决定的事",
+   "blocks": [
+    11
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ],
+ "aspects_b": [
+  {
+   "id": "aspect_1",
+   "label": "计划是否可行",
+   "blocks": [
+    4
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "时间和资源冲突",
+   "blocks": [
+    2,
+    3
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "可选调整办法及影响",
+   "blocks": [
+    5
+   ],
+   "keywords": [],
+   "verdict": "部分"
+  },
+  {
+   "id": "aspect_4",
+   "label": "需要我决定的事",
+   "blocks": [
+    6
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ]
+}

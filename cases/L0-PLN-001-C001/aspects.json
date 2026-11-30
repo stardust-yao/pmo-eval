@@ -1,0 +1,225 @@
+{
+  "_说明": "aspects 由 LLM 依据 query 抽取并标注落点；verdict 为判定结果。aspects_c（Copilot）为本次新判，待人工复核。",
+  "meta": {
+    "case_id": "L0-PLN-001-C001",
+    "a_name": "v1.1.1",
+    "b_name": "v1.1.2",
+    "c_name": "Copilot"
+  },
+  "qud": [
+    {
+      "id": "Q1",
+      "question": "【v1.1.1 query】\n我们要在今天下班前完成新的benchmark 測評。按现在的范围和资源，帮我理一版推进方案，列出阶段、关键工作、里程碑、先后依赖和时间安排，先不创建任务。\n\n【v1.1.2 query】\n我们要在[今天下班前]"
+    }
+  ],
+  "aspects_a": [
+    {
+      "id": "aspect_1",
+      "label": "阶段划分",
+      "blocks": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "keywords": [],
+      "verdict": "有"
+    },
+    {
+      "id": "aspect_2",
+      "label": "关键工作",
+      "blocks": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "keywords": [],
+      "verdict": "有"
+    },
+    {
+      "id": "aspect_3",
+      "label": "里程碑",
+      "blocks": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "keywords": [],
+      "verdict": "有"
+    },
+    {
+      "id": "aspect_4",
+      "label": "先后依赖",
+      "blocks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "keywords": [],
+      "verdict": "有"
+    },
+    {
+      "id": "aspect_5",
+      "label": "时间安排",
+      "blocks": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "keywords": [],
+      "verdict": "有"
+    },
+    {
+      "id": "aspect_6",
+      "label": "先不创建任务",
+      "blocks": [
+        0
+      ],
+      "keywords": [],
+      "verdict": "有"
+    }
+  ],
+  "aspects_b": [
+    {
+      "id": "aspect_1",
+      "label": "阶段划分",
+      "blocks": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "keywords": [],
+      "verdict": "有"
+    },
+    {
+      "id": "aspect_2",
+      "label": "关键工作",
+      "blocks": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "keywords": [],
+      "verdict": "有"
+    },
+    {
+      "id": "aspect_3",
+      "label": "里程碑",
+      "blocks": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "keywords": [],
+      "verdict": "部分"
+    },
+    {
+      "id": "aspect_4",
+      "label": "先后依赖",
+      "blocks": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "keywords": [],
+      "verdict": "有"
+    },
+    {
+      "id": "aspect_5",
+      "label": "时间安排",
+      "blocks": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "keywords": [],
+      "verdict": "有"
+    },
+    {
+      "id": "aspect_6",
+      "label": "先不创建任务",
+      "blocks": [
+        0
+      ],
+      "keywords": [],
+      "verdict": "有"
+    }
+  ],
+  "aspects_c": [
+    {
+      "id": "aspect_1",
+      "label": "阶段划分",
+      "blocks": [
+        1
+      ],
+      "keywords": [],
+      "verdict": "有"
+    },
+    {
+      "id": "aspect_2",
+      "label": "关键工作",
+      "blocks": [
+        1
+      ],
+      "keywords": [],
+      "verdict": "有"
+    },
+    {
+      "id": "aspect_3",
+      "label": "里程碑",
+      "blocks": [
+        1
+      ],
+      "keywords": [],
+      "verdict": "部分"
+    },
+    {
+      "id": "aspect_4",
+      "label": "先后依赖",
+      "blocks": [
+        1,
+        3
+      ],
+      "keywords": [],
+      "verdict": "有"
+    },
+    {
+      "id": "aspect_5",
+      "label": "时间安排",
+      "blocks": [
+        1
+      ],
+      "keywords": [],
+      "verdict": "有"
+    },
+    {
+      "id": "aspect_6",
+      "label": "先不创建任务",
+      "blocks": [
+        0
+      ],
+      "keywords": [],
+      "verdict": "有"
+    }
+  ]
+}

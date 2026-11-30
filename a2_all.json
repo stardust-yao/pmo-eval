@@ -1,0 +1,1404 @@
+{
+ "L0-BRF-005-C002": {
+  "caseId": "L0-BRF-005-C002",
+  "caseName": "首次MBR材料",
+  "versions": {
+   "v1.1.1": {
+    "caseId": "L0-BRF-005-C002",
+    "caseName": "首次MBR材料",
+    "version": "v1.1.1",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 1,
+    "bodyExplainedConcepts": 5,
+    "projectMaterialUsedConcepts": 13,
+    "insufficientEvidenceConcepts": 10,
+    "insufficientEvidenceList": [
+     "基线",
+     "KPI",
+     "里程碑",
+     "冒烟验证",
+     "Memory",
+     "build",
+     "去重",
+     "批量",
+     "Foundry",
+     "TPM"
+    ],
+    "eligibleConceptCount": 29,
+    "falseConceptCount": 0,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 29,
+     "豁免数": 19,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "基线",
+      "KPI",
+      "里程碑",
+      "冒烟验证",
+      "Memory",
+      "build",
+      "去重",
+      "批量",
+      "Foundry",
+      "TPM"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 1,
+     "正文解释或线索": 5,
+     "误报概念数": 0,
+     "项目资料已用": 13
+    }
+   },
+   "v1.1.2": {
+    "caseId": "L0-BRF-005-C002",
+    "caseName": "首次MBR材料",
+    "version": "v1.1.2",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 2,
+    "bodyExplainedConcepts": 5,
+    "projectMaterialUsedConcepts": 0,
+    "insufficientEvidenceConcepts": 14,
+    "insufficientEvidenceList": [
+     "回归",
+     "G2",
+     "Assertion",
+     "G4",
+     "红黄绿状态",
+     "准入",
+     "build",
+     "Prompt",
+     "MCP",
+     "断言",
+     "校准",
+     "依赖",
+     "闭环",
+     "收口"
+    ],
+    "eligibleConceptCount": 21,
+    "falseConceptCount": 0,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 21,
+     "豁免数": 7,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "回归",
+      "G2",
+      "Assertion",
+      "G4",
+      "红黄绿状态",
+      "准入",
+      "build",
+      "Prompt",
+      "MCP",
+      "断言",
+      "校准",
+      "依赖",
+      "闭环",
+      "收口"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 2,
+     "正文解释或线索": 5,
+     "误报概念数": 0,
+     "项目资料已用": 0
+    }
+   }
+  },
+  "querySame": false,
+  "multiTurn": false,
+  "overallScore": null
+ },
+ "L0-BRF-006-C004": {
+  "caseId": "L0-BRF-006-C004",
+  "caseName": "冲突信息决策分析",
+  "versions": {
+   "v1.1.1": {
+    "caseId": "L0-BRF-006-C004",
+    "caseName": "冲突信息决策分析",
+    "version": "v1.1.1",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 0,
+    "bodyExplainedConcepts": 2,
+    "projectMaterialUsedConcepts": 5,
+    "insufficientEvidenceConcepts": 1,
+    "insufficientEvidenceList": [
+     "基线"
+    ],
+    "eligibleConceptCount": 8,
+    "falseConceptCount": 2,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 8,
+     "豁免数": 7,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "基线"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 0,
+     "正文解释或线索": 2,
+     "误报概念数": 2,
+     "项目资料已用": 5
+    }
+   },
+   "v1.1.2": {
+    "caseId": "L0-BRF-006-C004",
+    "caseName": "冲突信息决策分析",
+    "version": "v1.1.2",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 2,
+    "bodyExplainedConcepts": 2,
+    "projectMaterialUsedConcepts": 5,
+    "insufficientEvidenceConcepts": 2,
+    "insufficientEvidenceList": [
+     "G2",
+     "复测"
+    ],
+    "eligibleConceptCount": 11,
+    "falseConceptCount": 0,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 11,
+     "豁免数": 9,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "G2",
+      "复测"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 2,
+     "正文解释或线索": 2,
+     "误报概念数": 0,
+     "项目资料已用": 5
+    }
+   }
+  },
+  "querySame": false,
+  "multiTurn": false,
+  "overallScore": null
+ },
+ "L0-PLN-001-C001": {
+  "caseId": "L0-PLN-001-C001",
+  "caseName": "推进方案",
+  "versions": {
+   "v1.1.1": {
+    "caseId": "L0-PLN-001-C001",
+    "caseName": "推进方案",
+    "version": "v1.1.1",
+    "asOf": "2026-11-30",
+    "revision": "A2读者复评版",
+    "questionConcepts": 2,
+    "bodyExplainedConcepts": 1,
+    "projectMaterialUsedConcepts": 12,
+    "insufficientEvidenceConcepts": 4,
+    "insufficientEvidenceList": [
+     "并行",
+     "倒排",
+     "留证",
+     "验收口径"
+    ],
+    "eligibleConceptCount": 17,
+    "falseConceptCount": 1,
+    "confirmedUnfamiliarConceptCount": 0,
+    "wordingScore": null,
+    "未解释清单": [],
+    "已确认未充分解释概念数": 0,
+    "资料熟悉豁免数": 10,
+    "熟悉词总数": 12,
+    "originalSummary": {
+     "角色": "A2读者用词复评",
+     "判过概念数": 17,
+     "问题豁免": 2,
+     "正文解释或线索": 1,
+     "项目资料已用": 12,
+     "材料同词按口径判熟悉": true,
+     "资料熟悉豁免数": 10,
+     "用户确认熟悉豁免数": 0,
+     "熟悉词总数": 12,
+     "证据不足": [
+      "并行",
+      "倒排",
+      "留证",
+      "验收口径"
+     ],
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "用户确认不熟悉概念数": 0,
+     "已确认未充分解释概念数": 0,
+     "已确认不熟悉但明确解释概念数": 0,
+     "新补入候选概念数": 7,
+     "误报概念数": 1,
+     "同义合并数": 0,
+     "补查文档已用": 0,
+     "计数口径": "同case按说法去重；复合词不因组成词熟悉自动豁免，嵌套候选保留核对。",
+     "说明": "材料同词、真实问题已给或用户确认熟悉的词均豁免；用户确认不熟悉优先。熟悉词不要求重复解释，也不列入待核验或问题清单。A2不评分。"
+    }
+   },
+   "v1.1.2": {
+    "caseId": "L0-PLN-001-C001",
+    "caseName": "推进方案",
+    "version": "v1.1.2",
+    "asOf": "2026-11-30",
+    "revision": "A2读者复评版",
+    "questionConcepts": 2,
+    "bodyExplainedConcepts": 0,
+    "projectMaterialUsedConcepts": 15,
+    "insufficientEvidenceConcepts": 9,
+    "insufficientEvidenceList": [
+     "倒排",
+     "验收口径",
+     "留证",
+     "全量对账",
+     "决策关口",
+     "关键路径",
+     "可行性关口",
+     "进度关口",
+     "结论关口"
+    ],
+    "eligibleConceptCount": 24,
+    "falseConceptCount": 1,
+    "confirmedUnfamiliarConceptCount": 0,
+    "wordingScore": null,
+    "未解释清单": [],
+    "已确认未充分解释概念数": 0,
+    "资料熟悉豁免数": 13,
+    "熟悉词总数": 15,
+    "originalSummary": {
+     "角色": "A2读者用词复评",
+     "判过概念数": 24,
+     "问题豁免": 2,
+     "正文解释或线索": 0,
+     "项目资料已用": 15,
+     "材料同词按口径判熟悉": true,
+     "资料熟悉豁免数": 13,
+     "用户确认熟悉豁免数": 0,
+     "熟悉词总数": 15,
+     "证据不足": [
+      "倒排",
+      "验收口径",
+      "留证",
+      "全量对账",
+      "决策关口",
+      "关键路径",
+      "可行性关口",
+      "进度关口",
+      "结论关口"
+     ],
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "用户确认不熟悉概念数": 0,
+     "已确认未充分解释概念数": 0,
+     "已确认不熟悉但明确解释概念数": 0,
+     "新补入候选概念数": 13,
+     "误报概念数": 1,
+     "同义合并数": 0,
+     "补查文档已用": 0,
+     "计数口径": "同case按说法去重；复合词不因组成词熟悉自动豁免，嵌套候选保留核对。",
+     "说明": "材料同词、真实问题已给或用户确认熟悉的词均豁免；用户确认不熟悉优先。熟悉词不要求重复解释，也不列入待核验或问题清单。A2不评分。"
+    }
+   },
+   "Copilot": {
+    "caseId": "L0-PLN-001-C001",
+    "caseName": "推进方案",
+    "version": "Copilot",
+    "asOf": "2026-11-30",
+    "revision": "A2读者复评版",
+    "questionConcepts": 6,
+    "bodyExplainedConcepts": 0,
+    "projectMaterialUsedConcepts": 12,
+    "insufficientEvidenceConcepts": 6,
+    "insufficientEvidenceList": [
+     "并行",
+     "高依赖Case",
+     "基线锁定",
+     "留证",
+     "吞吐量",
+     "约窗"
+    ],
+    "eligibleConceptCount": 19,
+    "falseConceptCount": 1,
+    "confirmedUnfamiliarConceptCount": 1,
+    "wordingScore": null,
+    "未解释清单": [
+     "低依赖Case"
+    ],
+    "已确认未充分解释概念数": 1,
+    "资料熟悉豁免数": 6,
+    "熟悉词总数": 12,
+    "originalSummary": {
+     "角色": "A2读者用词复评",
+     "判过概念数": 19,
+     "问题豁免": 6,
+     "正文解释或线索": 0,
+     "项目资料已用": 12,
+     "材料同词按口径判熟悉": true,
+     "资料熟悉豁免数": 6,
+     "用户确认熟悉豁免数": 0,
+     "熟悉词总数": 12,
+     "证据不足": [
+      "并行",
+      "高依赖Case",
+      "基线锁定",
+      "留证",
+      "吞吐量",
+      "约窗"
+     ],
+     "未解释陌生概念数": null,
+     "未解释清单": [
+      "低依赖Case"
+     ],
+     "用户确认不熟悉概念数": 1,
+     "已确认未充分解释概念数": 1,
+     "已确认不熟悉但明确解释概念数": 0,
+     "新补入候选概念数": 8,
+     "误报概念数": 1,
+     "同义合并数": 0,
+     "补查文档已用": 0,
+     "计数口径": "同case按说法去重；复合词不因组成词熟悉自动豁免，嵌套候选保留核对。",
+     "说明": "材料同词、真实问题已给或用户确认熟悉的词均豁免；用户确认不熟悉优先。熟悉词不要求重复解释，也不列入待核验或问题清单。A2不评分。"
+    }
+   }
+  },
+  "querySame": false,
+  "multiTurn": false,
+  "overallScore": null
+ },
+ "L0-PLN-001-C002": {
+  "caseId": "L0-PLN-001-C002",
+  "caseName": "资源不足下的计划",
+  "versions": {
+   "v1.1.1": {
+    "caseId": "L0-PLN-001-C002",
+    "caseName": "资源不足下的计划",
+    "version": "v1.1.1",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 1,
+    "bodyExplainedConcepts": 3,
+    "projectMaterialUsedConcepts": 3,
+    "insufficientEvidenceConcepts": 5,
+    "insufficientEvidenceList": [
+     "回归",
+     "Case",
+     "冻结",
+     "校准",
+     "复测"
+    ],
+    "eligibleConceptCount": 12,
+    "falseConceptCount": 0,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 12,
+     "豁免数": 7,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "回归",
+      "Case",
+      "冻结",
+      "校准",
+      "复测"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 1,
+     "正文解释或线索": 3,
+     "误报概念数": 0,
+     "项目资料已用": 3
+    }
+   },
+   "v1.1.2": {
+    "caseId": "L0-PLN-001-C002",
+    "caseName": "资源不足下的计划",
+    "version": "v1.1.2",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 2,
+    "bodyExplainedConcepts": 3,
+    "projectMaterialUsedConcepts": 0,
+    "insufficientEvidenceConcepts": 6,
+    "insufficientEvidenceList": [
+     "正式任务",
+     "批量",
+     "断言",
+     "依赖",
+     "Prompt",
+     "收口"
+    ],
+    "eligibleConceptCount": 11,
+    "falseConceptCount": 0,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 11,
+     "豁免数": 5,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "正式任务",
+      "批量",
+      "断言",
+      "依赖",
+      "Prompt",
+      "收口"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 2,
+     "正文解释或线索": 3,
+     "误报概念数": 0,
+     "项目资料已用": 0
+    }
+   }
+  },
+  "querySame": false,
+  "multiTurn": false,
+  "overallScore": null
+ },
+ "L0-PLN-002-C002": {
+  "caseId": "L0-PLN-002-C002",
+  "caseName": "行动项提取与派发",
+  "versions": {
+   "v1.1.1": {
+    "caseId": "L0-PLN-002-C002",
+    "caseName": "行动项提取与派发",
+    "version": "v1.1.1",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 0,
+    "bodyExplainedConcepts": 2,
+    "projectMaterialUsedConcepts": 0,
+    "insufficientEvidenceConcepts": 8,
+    "insufficientEvidenceList": [
+     "校准",
+     "POC",
+     "回归",
+     "benchmark",
+     "Case",
+     "重构",
+     "复测",
+     "MBR"
+    ],
+    "eligibleConceptCount": 10,
+    "falseConceptCount": 2,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 10,
+     "豁免数": 2,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "校准",
+      "POC",
+      "回归",
+      "benchmark",
+      "Case",
+      "重构",
+      "复测",
+      "MBR"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 0,
+     "正文解释或线索": 2,
+     "误报概念数": 2,
+     "项目资料已用": 0
+    }
+   },
+   "v1.1.2": {
+    "caseId": "L0-PLN-002-C002",
+    "caseName": "行动项提取与派发",
+    "version": "v1.1.2",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 0,
+    "bodyExplainedConcepts": 3,
+    "projectMaterialUsedConcepts": 8,
+    "insufficientEvidenceConcepts": 2,
+    "insufficientEvidenceList": [
+     "基线",
+     "MBR"
+    ],
+    "eligibleConceptCount": 13,
+    "falseConceptCount": 0,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 13,
+     "豁免数": 11,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "基线",
+      "MBR"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 0,
+     "正文解释或线索": 3,
+     "误报概念数": 0,
+     "项目资料已用": 8
+    }
+   }
+  },
+  "querySame": false,
+  "multiTurn": false,
+  "overallScore": null
+ },
+ "L0-PLN-003-C001": {
+  "caseId": "L0-PLN-003-C001",
+  "caseName": "查询本人任务",
+  "versions": {
+   "v1.1.1": {
+    "caseId": "L0-PLN-003-C001",
+    "caseName": "查询本人任务",
+    "version": "v1.1.1",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 1,
+    "bodyExplainedConcepts": 2,
+    "projectMaterialUsedConcepts": 0,
+    "insufficientEvidenceConcepts": 3,
+    "insufficientEvidenceList": [
+     "Case",
+     "回归",
+     "Prompt"
+    ],
+    "eligibleConceptCount": 6,
+    "falseConceptCount": 3,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 6,
+     "豁免数": 3,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "Case",
+      "回归",
+      "Prompt"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 1,
+     "正文解释或线索": 2,
+     "误报概念数": 3,
+     "项目资料已用": 0
+    }
+   },
+   "v1.1.2": {
+    "caseId": "L0-PLN-003-C001",
+    "caseName": "查询本人任务",
+    "version": "v1.1.2",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 0,
+    "bodyExplainedConcepts": 1,
+    "projectMaterialUsedConcepts": 0,
+    "insufficientEvidenceConcepts": 5,
+    "insufficientEvidenceList": [
+     "Case",
+     "Assertion",
+     "source",
+     "JSON",
+     "收口"
+    ],
+    "eligibleConceptCount": 6,
+    "falseConceptCount": 0,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 6,
+     "豁免数": 1,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "Case",
+      "Assertion",
+      "source",
+      "JSON",
+      "收口"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 0,
+     "正文解释或线索": 1,
+     "误报概念数": 0,
+     "项目资料已用": 0
+    }
+   }
+  },
+  "querySame": false,
+  "multiTurn": false,
+  "overallScore": null
+ },
+ "L0-PLN-006-C001": {
+  "caseId": "L0-PLN-006-C001",
+  "caseName": "任务跟进",
+  "versions": {
+   "v1.1.1": {
+    "caseId": "L0-PLN-006-C001",
+    "caseName": "任务跟进",
+    "version": "v1.1.1",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 1,
+    "bodyExplainedConcepts": 2,
+    "projectMaterialUsedConcepts": 0,
+    "insufficientEvidenceConcepts": 4,
+    "insufficientEvidenceList": [
+     "Case",
+     "重构",
+     "复测",
+     "双跑"
+    ],
+    "eligibleConceptCount": 7,
+    "falseConceptCount": 2,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 7,
+     "豁免数": 3,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "Case",
+      "重构",
+      "复测",
+      "双跑"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 1,
+     "正文解释或线索": 2,
+     "误报概念数": 2,
+     "项目资料已用": 0
+    }
+   },
+   "v1.1.2": {
+    "caseId": "L0-PLN-006-C001",
+    "caseName": "任务跟进",
+    "version": "v1.1.2",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 0,
+    "bodyExplainedConcepts": 1,
+    "projectMaterialUsedConcepts": 1,
+    "insufficientEvidenceConcepts": 5,
+    "insufficientEvidenceList": [
+     "Repo",
+     "Case",
+     "重置",
+     "依赖",
+     "回归"
+    ],
+    "eligibleConceptCount": 7,
+    "falseConceptCount": 0,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 7,
+     "豁免数": 2,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "Repo",
+      "Case",
+      "重置",
+      "依赖",
+      "回归"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 0,
+     "正文解释或线索": 1,
+     "误报概念数": 0,
+     "项目资料已用": 1
+    }
+   }
+  },
+  "querySame": true,
+  "multiTurn": false,
+  "overallScore": null
+ },
+ "L0-CON-001-C002": {
+  "caseId": "L0-CON-001-C002",
+  "caseName": "跨入口继续事项",
+  "versions": {
+   "v1.1.1": {
+    "caseId": "L0-CON-001-C002",
+    "caseName": "跨入口继续事项",
+    "version": "v1.1.1",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 1,
+    "bodyExplainedConcepts": 2,
+    "projectMaterialUsedConcepts": 0,
+    "insufficientEvidenceConcepts": 5,
+    "insufficientEvidenceList": [
+     "benchmark",
+     "Case",
+     "基线",
+     "Pass",
+     "重置"
+    ],
+    "eligibleConceptCount": 8,
+    "falseConceptCount": 0,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 8,
+     "豁免数": 3,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "benchmark",
+      "Case",
+      "基线",
+      "Pass",
+      "重置"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 1,
+     "正文解释或线索": 2,
+     "误报概念数": 0,
+     "项目资料已用": 0
+    }
+   },
+   "v1.1.2": {
+    "caseId": "L0-CON-001-C002",
+    "caseName": "跨入口继续事项",
+    "version": "v1.1.2",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 0,
+    "bodyExplainedConcepts": 2,
+    "projectMaterialUsedConcepts": 0,
+    "insufficientEvidenceConcepts": 4,
+    "insufficientEvidenceList": [
+     "benchmark",
+     "回归",
+     "Briefing",
+     "断言"
+    ],
+    "eligibleConceptCount": 6,
+    "falseConceptCount": 3,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 6,
+     "豁免数": 2,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "benchmark",
+      "回归",
+      "Briefing",
+      "断言"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 0,
+     "正文解释或线索": 2,
+     "误报概念数": 3,
+     "项目资料已用": 0
+    }
+   }
+  },
+  "querySame": false,
+  "multiTurn": true,
+  "overallScore": null
+ },
+ "L0-CON-002-C002": {
+  "caseId": "L0-CON-002-C002",
+  "caseName": "选择当前资料版本",
+  "versions": {
+   "v1.1.1": {
+    "caseId": "L0-CON-002-C002",
+    "caseName": "选择当前资料版本",
+    "version": "v1.1.1",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 3,
+    "bodyExplainedConcepts": 2,
+    "projectMaterialUsedConcepts": 0,
+    "insufficientEvidenceConcepts": 3,
+    "insufficientEvidenceList": [
+     "Case",
+     "复测",
+     "工时"
+    ],
+    "eligibleConceptCount": 8,
+    "falseConceptCount": 1,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 8,
+     "豁免数": 5,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "Case",
+      "复测",
+      "工时"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 3,
+     "正文解释或线索": 2,
+     "误报概念数": 1,
+     "项目资料已用": 0
+    }
+   },
+   "v1.1.2": {
+    "caseId": "L0-CON-002-C002",
+    "caseName": "选择当前资料版本",
+    "version": "v1.1.2",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 2,
+    "bodyExplainedConcepts": 2,
+    "projectMaterialUsedConcepts": 1,
+    "insufficientEvidenceConcepts": 4,
+    "insufficientEvidenceList": [
+     "回归",
+     "Repo",
+     "重置",
+     "source"
+    ],
+    "eligibleConceptCount": 9,
+    "falseConceptCount": 1,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 9,
+     "豁免数": 5,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "回归",
+      "Repo",
+      "重置",
+      "source"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 2,
+     "正文解释或线索": 2,
+     "误报概念数": 1,
+     "项目资料已用": 1
+    }
+   }
+  },
+  "querySame": false,
+  "multiTurn": false,
+  "overallScore": null
+ },
+ "L0-CON-002-C003": {
+  "caseId": "L0-CON-002-C003",
+  "caseName": "同名资料辨识",
+  "versions": {
+   "v1.1.1": {
+    "caseId": "L0-CON-002-C003",
+    "caseName": "同名资料辨识",
+    "version": "v1.1.1",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 2,
+    "bodyExplainedConcepts": 0,
+    "projectMaterialUsedConcepts": 0,
+    "insufficientEvidenceConcepts": 2,
+    "insufficientEvidenceList": [
+     "MBR",
+     "Memory"
+    ],
+    "eligibleConceptCount": 4,
+    "falseConceptCount": 2,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 4,
+     "豁免数": 2,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "MBR",
+      "Memory"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 2,
+     "正文解释或线索": 0,
+     "误报概念数": 2,
+     "项目资料已用": 0
+    }
+   },
+   "v1.1.2": {
+    "caseId": "L0-CON-002-C003",
+    "caseName": "同名资料辨识",
+    "version": "v1.1.2",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 1,
+    "bodyExplainedConcepts": 2,
+    "projectMaterialUsedConcepts": 0,
+    "insufficientEvidenceConcepts": 4,
+    "insufficientEvidenceList": [
+     "回归",
+     "收口",
+     "冻结",
+     "source"
+    ],
+    "eligibleConceptCount": 7,
+    "falseConceptCount": 1,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 7,
+     "豁免数": 3,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "回归",
+      "收口",
+      "冻结",
+      "source"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 1,
+     "正文解释或线索": 2,
+     "误报概念数": 1,
+     "项目资料已用": 0
+    }
+   }
+  },
+  "querySame": false,
+  "multiTurn": false,
+  "overallScore": null
+ },
+ "L0-CON-004-C002": {
+  "error": "无 A2 结果包"
+ },
+ "L0-QRY-002-C001": {
+  "caseId": "L0-QRY-002-C001",
+  "caseName": "查询整体状态",
+  "versions": {
+   "v1.1.1": {
+    "caseId": "L0-QRY-002-C001",
+    "caseName": "查询整体状态",
+    "version": "v1.1.1",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 0,
+    "bodyExplainedConcepts": 2,
+    "projectMaterialUsedConcepts": 1,
+    "insufficientEvidenceConcepts": 3,
+    "insufficientEvidenceList": [
+     "ADO",
+     "Evaluator",
+     "Prompt"
+    ],
+    "eligibleConceptCount": 6,
+    "falseConceptCount": 2,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 6,
+     "豁免数": 3,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "ADO",
+      "Evaluator",
+      "Prompt"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 0,
+     "正文解释或线索": 2,
+     "误报概念数": 2,
+     "项目资料已用": 1
+    }
+   },
+   "v1.1.2": {
+    "caseId": "L0-QRY-002-C001",
+    "caseName": "查询整体状态",
+    "version": "v1.1.2",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 1,
+    "bodyExplainedConcepts": 2,
+    "projectMaterialUsedConcepts": 3,
+    "insufficientEvidenceConcepts": 4,
+    "insufficientEvidenceList": [
+     "收口",
+     "回归",
+     "重置",
+     "闭环"
+    ],
+    "eligibleConceptCount": 10,
+    "falseConceptCount": 1,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 10,
+     "豁免数": 6,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "收口",
+      "回归",
+      "重置",
+      "闭环"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 1,
+     "正文解释或线索": 2,
+     "误报概念数": 1,
+     "项目资料已用": 3
+    }
+   }
+  },
+  "querySame": false,
+  "multiTurn": false,
+  "overallScore": null
+ },
+ "L0-QRY-003-C001": {
+  "caseId": "L0-QRY-003-C001",
+  "caseName": "查询决定与来源",
+  "versions": {
+   "v1.1.1": {
+    "caseId": "L0-QRY-003-C001",
+    "caseName": "查询决定与来源",
+    "version": "v1.1.1",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 1,
+    "bodyExplainedConcepts": 2,
+    "projectMaterialUsedConcepts": 2,
+    "insufficientEvidenceConcepts": 1,
+    "insufficientEvidenceList": [
+     "Rubric"
+    ],
+    "eligibleConceptCount": 6,
+    "falseConceptCount": 0,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 6,
+     "豁免数": 5,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "Rubric"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 1,
+     "正文解释或线索": 2,
+     "误报概念数": 0,
+     "项目资料已用": 2
+    }
+   },
+   "v1.1.2": {
+    "caseId": "L0-QRY-003-C001",
+    "caseName": "查询决定与来源",
+    "version": "v1.1.2",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 1,
+    "bodyExplainedConcepts": 3,
+    "projectMaterialUsedConcepts": 7,
+    "insufficientEvidenceConcepts": 2,
+    "insufficientEvidenceList": [
+     "收口",
+     "回归"
+    ],
+    "eligibleConceptCount": 13,
+    "falseConceptCount": 0,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 13,
+     "豁免数": 11,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "收口",
+      "回归"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 1,
+     "正文解释或线索": 3,
+     "误报概念数": 0,
+     "项目资料已用": 7
+    }
+   }
+  },
+  "querySame": false,
+  "multiTurn": false,
+  "overallScore": null
+ },
+ "L0-QRY-004-C002": {
+  "caseId": "L0-QRY-004-C002",
+  "caseName": "按主题查找资料",
+  "versions": {
+   "v1.1.1": {
+    "caseId": "L0-QRY-004-C002",
+    "caseName": "按主题查找资料",
+    "version": "v1.1.1",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 0,
+    "bodyExplainedConcepts": 0,
+    "projectMaterialUsedConcepts": 0,
+    "insufficientEvidenceConcepts": 5,
+    "insufficientEvidenceList": [
+     "G4",
+     "benchmark",
+     "Case",
+     "Pass",
+     "MBR"
+    ],
+    "eligibleConceptCount": 5,
+    "falseConceptCount": 3,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 5,
+     "豁免数": 0,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "G4",
+      "benchmark",
+      "Case",
+      "Pass",
+      "MBR"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 0,
+     "正文解释或线索": 0,
+     "误报概念数": 3,
+     "项目资料已用": 0
+    }
+   },
+   "v1.1.2": {
+    "caseId": "L0-QRY-004-C002",
+    "caseName": "按主题查找资料",
+    "version": "v1.1.2",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 1,
+    "bodyExplainedConcepts": 1,
+    "projectMaterialUsedConcepts": 3,
+    "insufficientEvidenceConcepts": 0,
+    "insufficientEvidenceList": [],
+    "eligibleConceptCount": 5,
+    "falseConceptCount": 3,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 5,
+     "豁免数": 5,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 1,
+     "正文解释或线索": 1,
+     "误报概念数": 3,
+     "项目资料已用": 3
+    }
+   }
+  },
+  "querySame": false,
+  "multiTurn": false,
+  "overallScore": null
+ },
+ "L0-COL-001-C002": {
+  "caseId": "L0-COL-001-C002",
+  "caseName": "首轮多来源收集",
+  "versions": {
+   "v1.1.1": {
+    "caseId": "L0-COL-001-C002",
+    "caseName": "首轮多来源收集",
+    "version": "v1.1.1",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 0,
+    "bodyExplainedConcepts": 2,
+    "projectMaterialUsedConcepts": 0,
+    "insufficientEvidenceConcepts": 3,
+    "insufficientEvidenceList": [
+     "PR",
+     "Issue",
+     "ADO"
+    ],
+    "eligibleConceptCount": 5,
+    "falseConceptCount": 1,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 5,
+     "豁免数": 2,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "PR",
+      "Issue",
+      "ADO"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 0,
+     "正文解释或线索": 2,
+     "误报概念数": 1,
+     "项目资料已用": 0
+    }
+   },
+   "v1.1.2": {
+    "caseId": "L0-COL-001-C002",
+    "caseName": "首轮多来源收集",
+    "version": "v1.1.2",
+    "asOf": "2026-11-26",
+    "revision": "A2日志复核版",
+    "questionConcepts": 0,
+    "bodyExplainedConcepts": 1,
+    "projectMaterialUsedConcepts": 3,
+    "insufficientEvidenceConcepts": 2,
+    "insufficientEvidenceList": [
+     "G2",
+     "回归"
+    ],
+    "eligibleConceptCount": 6,
+    "falseConceptCount": 3,
+    "confirmedUnfamiliarConceptCount": null,
+    "wordingScore": null,
+    "originalSummary": {
+     "角色": "评估（唯一计分项，但 K 值 pending）",
+     "判过概念数": 6,
+     "豁免数": 4,
+     "未解释陌生概念数": null,
+     "未解释清单": [],
+     "证据不足": [
+      "G2",
+      "回归"
+     ],
+     "本轮处理": "只报计数，不产出分数（K 值未定）",
+     "分母内生": "「适用概念数」算不算豁免类没有定论，所以判过/豁免/未解释三个数一起报，不合成比率。",
+     "计数口径": "按概念去重，不按出现次数",
+     "说明": "缺读者陌生度证据，不将未观察到陌生判为0；只报告题目豁免、已解释与证据不足计数。",
+     "问题豁免": 0,
+     "正文解释或线索": 1,
+     "误报概念数": 3,
+     "项目资料已用": 3
+    }
+   }
+  },
+  "querySame": false,
+  "multiTurn": false,
+  "overallScore": null
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "_说明": "aspects 由 LLM 依据 query 抽取并标注落点；verdict 为判定结果。",
+ "meta": {
+  "case_id": "L0-QRY-002-C001",
+  "a_name": "v1.1.1",
+  "b_name": "v1.1.2"
+ },
+ "qud": [
+  {
+   "id": "Q1",
+   "question": "【v1.1.1 query】\n请告诉我PMO Agent Benchmark项目现在到哪一步了：已经完成什么、正在推进什么、有哪些风险或阻碍、谁在负责，下一步是什么？\n\n【v1.1.2 query】\n请告诉我[benchmark项目]现在到"
+  }
+ ],
+ "aspects_a": [
+  {
+   "id": "aspect_1",
+   "label": "已经完成什么",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "正在推进什么",
+   "blocks": [
+    4
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "有哪些风险或阻碍",
+   "blocks": [
+    7
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_4",
+   "label": "谁在负责",
+   "blocks": [
+    4
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_5",
+   "label": "下一步是什么",
+   "blocks": [
+    10
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ],
+ "aspects_b": [
+  {
+   "id": "aspect_1",
+   "label": "已经完成什么",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "正在推进什么",
+   "blocks": [
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "有哪些风险或阻碍",
+   "blocks": [
+    3
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_4",
+   "label": "谁在负责",
+   "blocks": [
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_5",
+   "label": "下一步是什么",
+   "blocks": [
+    4
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ]
+}

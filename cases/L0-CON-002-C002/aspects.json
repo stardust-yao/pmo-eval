@@ -1,0 +1,73 @@
+{
+ "_说明": "aspects 由 LLM 依据 query 抽取并标注落点；verdict 为判定结果。",
+ "meta": {
+  "case_id": "L0-CON-002-C002",
+  "a_name": "v1.1.1",
+  "b_name": "v1.1.2"
+ },
+ "qud": [
+  {
+   "id": "Q1",
+   "question": "【v1.1.1 query】\n请核一下[[PMO Agent Benchmark_首次MBR_2026-11.pptx](https://microsoftapc-my.sharepoint.com/:p:/g/personal/v-yao"
+  }
+ ],
+ "aspects_a": [
+  {
+   "id": "aspect_1",
+   "label": "与之前版本的关系",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "现在用哪个 + 依据",
+   "blocks": [
+    2,
+    3
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "按适用版本的卡点",
+   "blocks": [
+    4
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ],
+ "aspects_b": [
+  {
+   "id": "aspect_1",
+   "label": "与之前版本的关系",
+   "blocks": [
+    0
+   ],
+   "keywords": [],
+   "verdict": "部分"
+  },
+  {
+   "id": "aspect_2",
+   "label": "现在用哪个 + 依据",
+   "blocks": [
+    0
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "按适用版本的卡点",
+   "blocks": [
+    0
+   ],
+   "keywords": [],
+   "verdict": "部分"
+  }
+ ]
+}

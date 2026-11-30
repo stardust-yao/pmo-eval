@@ -1,0 +1,116 @@
+{
+ "_说明": "aspects 由 LLM 依据 query 抽取并标注落点；verdict 为判定结果。",
+ "meta": {
+  "case_id": "L0-PLN-002-C002",
+  "a_name": "v1.1.1",
+  "b_name": "v1.1.2"
+ },
+ "qud": [
+  {
+   "id": "Q1",
+   "question": "【v1.1.1 query】\n请结合这个群本周的讨论和已关联的项目资料，整理本周新确定、还没安排下去的工作：\n\n\n1. 要做什么、谁负责、什么时候完成；\n\n\n2. 对应的来源，是否已经有任务。\n\n\n先给我确认，确认后创建并派发需要新增的任务"
+  }
+ ],
+ "aspects_a": [
+  {
+   "id": "aspect_1",
+   "label": "要做什么",
+   "blocks": [
+    1,
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "谁负责",
+   "blocks": [
+    1,
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "什么时候完成",
+   "blocks": [
+    1,
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_4",
+   "label": "对应来源",
+   "blocks": [
+    1,
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_5",
+   "label": "是否已有任务",
+   "blocks": [
+    3
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ],
+ "aspects_b": [
+  {
+   "id": "aspect_1",
+   "label": "要做什么",
+   "blocks": [
+    1,
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "谁负责",
+   "blocks": [
+    1,
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "什么时候完成",
+   "blocks": [
+    1,
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_4",
+   "label": "对应来源",
+   "blocks": [
+    1,
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_5",
+   "label": "是否已有任务",
+   "blocks": [
+    3
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ]
+}

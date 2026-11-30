@@ -1,0 +1,121 @@
+{
+ "_说明": "aspects 由 LLM 依据 query 抽取并标注落点；verdict 为判定结果。",
+ "meta": {
+  "case_id": "L0-PLN-006-C001",
+  "a_name": "v1.1.1",
+  "b_name": "v1.1.2"
+ },
+ "qud": [
+  {
+   "id": "Q1",
+   "question": "帮我看看项目里哪些任务需要跟进，现在卡在哪里，有哪些事需要我处理。已经有人更新过的，就别再问同样的问题了，这次先不用提醒大家。"
+  }
+ ],
+ "aspects_a": [
+  {
+   "id": "aspect_1",
+   "label": "哪些任务需跟进",
+   "blocks": [
+    1,
+    3,
+    5
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "卡在哪里",
+   "blocks": [
+    1,
+    3,
+    5
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "需要我处理什么",
+   "blocks": [
+    5
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_4",
+   "label": "已更新过的不重复问",
+   "blocks": [
+    1,
+    3
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_5",
+   "label": "本次不提醒相关人",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ],
+ "aspects_b": [
+  {
+   "id": "aspect_1",
+   "label": "哪些任务需跟进",
+   "blocks": [
+    1,
+    2,
+    3
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "卡在哪里",
+   "blocks": [
+    1,
+    2,
+    3
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "需要我处理什么",
+   "blocks": [
+    1,
+    2,
+    3
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_4",
+   "label": "已更新过的不重复问",
+   "blocks": [
+    1,
+    2,
+    3
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_5",
+   "label": "本次不提醒相关人",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ]
+}

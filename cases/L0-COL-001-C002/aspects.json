@@ -1,0 +1,91 @@
+{
+ "_说明": "aspects 由 LLM 依据 query 抽取并标注落点；verdict 为判定结果。",
+ "meta": {
+  "case_id": "L0-COL-001-C002",
+  "a_name": "v1.1.1",
+  "b_name": "v1.1.2"
+ },
+ "qud": [
+  {
+   "id": "Q1",
+   "question": "【v1.1.1 query】\n这个项目已经运行一段时间，资料分散在[https://teams.microsoft.com/l/channel/19%3ActjZmMBGeyBNlFMLq0ixIqnnIRSowLsw2CMhqX9nrkY"
+  }
+ ],
+ "aspects_a": [
+  {
+   "id": "aspect_1",
+   "label": "Teams 频道",
+   "blocks": [
+    0
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "11 个群聊/会议群",
+   "blocks": [
+    0
+   ],
+   "keywords": [],
+   "verdict": "无"
+  },
+  {
+   "id": "aspect_3",
+   "label": "SharePoint 文件夹",
+   "blocks": [
+    0
+   ],
+   "keywords": [],
+   "verdict": "无"
+  },
+  {
+   "id": "aspect_4",
+   "label": "GitHub",
+   "blocks": [
+    0
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ],
+ "aspects_b": [
+  {
+   "id": "aspect_1",
+   "label": "Teams 频道",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "11 个群聊/会议群",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "SharePoint 文件夹",
+   "blocks": [
+    6
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_4",
+   "label": "GitHub",
+   "blocks": [
+    3,
+    4
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ]
+}

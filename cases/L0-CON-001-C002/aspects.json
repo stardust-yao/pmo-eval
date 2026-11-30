@@ -1,0 +1,91 @@
+{
+ "_说明": "aspects 由 LLM 依据 query 抽取并标注落点；verdict 为判定结果。",
+ "meta": {
+  "case_id": "L0-CON-001-C002",
+  "a_name": "v1.1.1",
+  "b_name": "v1.1.2"
+ },
+ "qud": [
+  {
+   "id": "Q1",
+   "question": "【v1.1.1 query】\n接着看之前在PMO Agent里讨论的[token不足的風險]，我選c方案。把這個方案發到群裏，然後根據大家的反饋记录一下，现在有效的结论、进展到哪一步、变化依据和下一步。\n\n【v1.1.2 query】\n接着"
+  }
+ ],
+ "aspects_a": [
+  {
+   "id": "aspect_1",
+   "label": "当前有效结论",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "进展到哪一步",
+   "blocks": [
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "变化依据",
+   "blocks": [
+    3
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_4",
+   "label": "下一步",
+   "blocks": [
+    4,
+    5
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ],
+ "aspects_b": [
+  {
+   "id": "aspect_1",
+   "label": "当前有效结论",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "部分"
+  },
+  {
+   "id": "aspect_2",
+   "label": "进展到哪一步",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "变化依据",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "部分"
+  },
+  {
+   "id": "aspect_4",
+   "label": "下一步",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ]
+}

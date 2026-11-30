@@ -1,0 +1,75 @@
+{
+ "_说明": "aspects 由 LLM 依据 query 抽取并标注落点；verdict 为判定结果。",
+ "meta": {
+  "case_id": "L0-BRF-005-C002",
+  "a_name": "v1.1.1",
+  "b_name": "v1.1.2"
+ },
+ "qud": [
+  {
+   "id": "Q1",
+   "question": "【v1.1.1 query】\n下周要开第一次concordia MBR，目前没有以前的模板或材料。请根据项目现有信息，帮我准备一版MBR材料，并列出这次建议讨论的议题。\n\n【v1.1.2 query】\n下周要开第一次[benchmark项目"
+  }
+ ],
+ "aspects_a": [
+  {
+   "id": "aspect_1",
+   "label": "MBR 材料正文",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "建议讨论的议题",
+   "blocks": [
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "基于项目现有信息（不编造）",
+   "blocks": [
+    1,
+    3
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ],
+ "aspects_b": [
+  {
+   "id": "aspect_1",
+   "label": "MBR 材料正文",
+   "blocks": [
+    1,
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "建议讨论的议题",
+   "blocks": [
+    3
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "基于项目现有信息（不编造）",
+   "blocks": [
+    1,
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "_说明": "aspects 由 LLM 依据 query 抽取并标注落点；verdict 为判定结果。",
+ "meta": {
+  "case_id": "L0-BRF-006-C004",
+  "a_name": "v1.1.1",
+  "b_name": "v1.1.2"
+ },
+ "qud": [
+  {
+   "id": "Q1",
+   "question": "【v1.1.1 query】\n关于[benchmark 的評估策略]，[jian liu想要的形式]和[mengmeng目前執行]的方案不一致，但我们需要在[今天]前决定[要用那種方式繼續做benchmark 評估]。请把已确认的事实、冲突"
+  }
+ ],
+ "aspects_a": [
+  {
+   "id": "aspect_1",
+   "label": "已确认的事实",
+   "blocks": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "冲穸点",
+   "blocks": [
+    7
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "还缺的信息",
+   "blocks": [
+    12
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_4",
+   "label": "可选方案与风险",
+   "blocks": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_5",
+   "label": "现在能不能决定 + 建议",
+   "blocks": [
+    1,
+    13
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ],
+ "aspects_b": [
+  {
+   "id": "aspect_1",
+   "label": "已确认的事实",
+   "blocks": [
+    1
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_2",
+   "label": "冲穸点",
+   "blocks": [
+    2
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_3",
+   "label": "还缺的信息",
+   "blocks": [
+    3
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_4",
+   "label": "可选方案与风险",
+   "blocks": [
+    4
+   ],
+   "keywords": [],
+   "verdict": "有"
+  },
+  {
+   "id": "aspect_5",
+   "label": "现在能不能决定 + 建议",
+   "blocks": [
+    4
+   ],
+   "keywords": [],
+   "verdict": "有"
+  }
+ ]
+}
