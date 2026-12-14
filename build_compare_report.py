@@ -50,9 +50,15 @@ def affected_spans(raw, rows, findings):
                 q = q.split(" / ")[0].strip()
             if len(q) < 2:
                 continue
-            start = raw.find(q)
-            if start >= 0:
-                spans.append((start, start + len(q), reason))
+            # 优先用 start/end（discover 词边界定位），否则 raw.find（会误定位到同词首现位置）
+            if f.get("start") is not None and f.get("end") is not None:
+                start, end = f["start"], f["end"]
+            else:
+                start = raw.find(q)
+                if start < 0:
+                    continue
+                end = start + len(q)
+            spans.append((start, end, reason))
         else:
             row = sent_by_g.get(g)
             if row:
