@@ -117,6 +117,10 @@ main{{min-width:0}}h1{{font-size:23px;margin:0 0 4px}}
 .lg{{display:flex;align-items:center;gap:6px}}
 .lg i{{width:12px;height:12px;border-radius:3px;display:inline-block;border:1px solid}}
 .scorewrap{{background:#fff;border:1px solid var(--stroke);border-radius:8px;padding:16px 20px;margin:0 0 16px}}
+.summary{{background:#fff;border:1px solid var(--stroke);border-radius:8px;padding:16px 20px;margin:0 0 16px;border-left:4px solid var(--accent)}}
+.summary h2{{font-size:15px;margin:0 0 8px}}
+.summary p{{font-size:13.5px;line-height:1.85;margin:0;color:var(--fg)}}
+.summary b{{color:var(--accent)}}
 .scorewrap h2{{font-size:15px;margin:0 0 2px}}
 .scsub{{font-size:12.5px;color:var(--muted);margin:0 0 10px}}
 .scsub .up{{color:#2f7d4f;font-weight:650}}
@@ -167,6 +171,7 @@ box-shadow:0 6px 18px rgba(0,0,0,.22);pointer-events:none;font-weight:400}}
 <h1>{title}</h1>
 <p class="sub">{subtitle}</p>
 <div class="legend"><span class="lg"><i style="background:{redbg};border-color:{red}"></i>问题段落（悬停看说明）</span></div>
+{summary}
 {score_table}
 {sections}
 </main></div>
@@ -211,7 +216,7 @@ box-shadow:0 6px 18px rgba(0,0,0,.22);pointer-events:none;font-weight:400}}
 </body></html>"""
 
 
-def build_report(scores, orig_scores, model_dirs, model_labels, title, subtitle, out_path):
+def build_report(scores, orig_scores, model_dirs, model_labels, title, subtitle, out_path, summary=""):
     """生成对比报告 HTML。model_dirs: {model_key: 原文目录 Path}。"""
     cases = sorted(next(iter(scores.values())).keys())
     from plaineval.case.linguistics import source_units
@@ -264,6 +269,7 @@ def build_report(scores, orig_scores, model_dirs, model_labels, title, subtitle,
     html = _TEMPLATE.format(
         title=title, subtitle=subtitle, sidebar="".join(sidebar_items),
         score_table=score_table, sections="".join(sections),
+        summary=(f'<div class="summary"><h2>结论摘要</h2><p>{summary}</p></div>' if summary else ""),
         red=RED, redbg=REDBG,
     )
     Path(out_path).write_text(html, encoding="utf-8")
@@ -279,6 +285,7 @@ def main():
     ap.add_argument("--out", default="report.html")
     ap.add_argument("--title", default="多模型对比报告")
     ap.add_argument("--subtitle", default="")
+    ap.add_argument("--summary", default="", help="结论摘要 HTML 片段（可选，插入分数表之前）")
     args = ap.parse_args()
 
     scores = json.load(open(args.scores, encoding="utf-8"))
@@ -286,7 +293,7 @@ def main():
     labels = json.load(open(args.labels, encoding="utf-8")) if args.labels else {}
     root = Path(args.dir)
     model_dirs = {m: root / m for m in scores}
-    out = build_report(scores, orig, model_dirs, labels, args.title, args.subtitle, args.out)
+    out = build_report(scores, orig, model_dirs, labels, args.title, args.subtitle, args.out, args.summary)
     print(f"报告已生成 → {out}")
 
 
