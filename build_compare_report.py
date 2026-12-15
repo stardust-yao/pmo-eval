@@ -221,29 +221,37 @@ def build_report(scores, orig_scores, model_dirs, model_labels, title, subtitle,
     cases = sorted(next(iter(scores.values())).keys())
     from plaineval.case.linguistics import source_units
 
-    # 三组分数表（以原版为基准，差值红绿着色）
+    # 三组分数表（以原版为基准，差值红绿着色）+ 模型间对比列
     model_keys = list(scores.keys())
+    pair_diff = len(model_keys) >= 2
     score_rows = []
     for case in cases:
         cells = "".join(f'<td class="n">{scores[m][case]["score"]:.2f}</td>'
                         for m in model_keys)
         o = orig_scores.get(case)
+        o_cell = f'<td class="o">{o}</td>' if o is not None else '<td class="o">—</td>'
+        d_cells = ""
         if o is not None:
-            o_cell = f'<td class="o">{o}</td>'
             d_cells = "".join(diff_cell(scores[m][case]["score"] - o) for m in model_keys)
-        else:
-            o_cell, d_cells = '<td class="o">—</td>', ""
+        if pair_diff:
+            # 模型间对比：第 2 个模型 − 第 1 个模型
+            d_cells += diff_cell(scores[model_keys[1]][case]["score"] - scores[model_keys[0]][case]["score"])
         score_rows.append(f'<tr><td>{case}</td>{cells}{o_cell}{d_cells}</tr>')
     avg = {m: sum(scores[m][c]["score"] for c in cases) / len(cases) for m in model_keys}
     head_cols = "".join(f'<th>{model_labels.get(m, m)}</th>' for m in model_keys)
-    diff_cols = "".join(f'<th>{model_labels.get(m, m)}−原版</th>' for m in model_keys) if orig_scores else ""
+    orig_head = "<th>原版</th>" if orig_scores else ""
+    diff_cols = ""
+    if orig_scores:
+        diff_cols = "".join(f'<th>{model_labels.get(m, m)}−原版</th>' for m in model_keys)
+    if pair_diff:
+        diff_cols += f'<th>{model_labels.get(model_keys[1], model_keys[1])}−{model_labels.get(model_keys[0], model_keys[0])}</th>'
     score_table = (
         f'<div class="scorewrap"><h2>三组分数对比（总分 = 100 ×（1 − 受影响字数/回答总字数））</h2>'
         f'<p class="scsub">{" · ".join(f"{model_labels.get(m,m)} <b>{avg[m]:.2f}</b>" for m in model_keys)}'
         f'{(" · 原版 <b>%.2f</b>" % (sum(orig_scores[c] for c in cases)/len(cases))) if orig_scores else ""}'
         f' · <span class="up">▲ 分高 = 问题少</span> / <span class="down">▼ 分低 = 问题多</span></p>'
         f'<table class="score"><thead><tr><th>Case</th>{head_cols}'
-        f'{("<th>原版</th>" + diff_cols) if orig_scores else ""}</tr></thead>'
+        f'{orig_head}{diff_cols}</tr></thead>'
         f'<tbody>{"".join(score_rows)}</tbody></table></div>')
 
     # 每 case 左右两栏标注
