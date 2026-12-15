@@ -141,7 +141,7 @@ padding-bottom:10px;margin-bottom:12px}}
 .case header .num{{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}}
 .case h2{{font-size:15px;margin:0}}
 .case h2 em{{font-style:normal;font-weight:400;color:var(--muted);font-size:13px;margin-left:4px}}
-.pair{{display:grid;grid-template-columns:1fr 1fr;gap:16px}}
+.pair{{display:grid;grid-template-columns:repeat(var(--cols,2),minmax(0,1fr));gap:16px}}
 .col{{min-width:0;border:1px solid var(--stroke);border-radius:6px;overflow:hidden}}
 .colhd{{display:flex;align-items:baseline;justify-content:space-between;gap:10px;
 padding:8px 12px;background:#f1f3f4;border-bottom:1px solid var(--stroke);font-size:13px}}
@@ -272,7 +272,7 @@ def build_report(scores, orig_scores, model_dirs, model_labels, title, subtitle,
                 f'（受影响 {sc["affected"]} 字）</span></div><div class="doc">{body}</div></div>')
         sections.append(
             f'<section class="case" id="{case}"><header><span class="num">{i:02d}</span>'
-            f'<h2>{case}</h2></header><div class="pair">{"".join(cols)}</div></section>')
+            f'<h2>{case}</h2></header><div class="pair" style="--cols:{len(model_keys)}">{"".join(cols)}</div></section>')
 
     html = _TEMPLATE.format(
         title=title, subtitle=subtitle, sidebar="".join(sidebar_items),
